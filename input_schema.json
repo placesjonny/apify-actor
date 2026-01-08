@@ -1,0 +1,44 @@
+{
+    "title": "Swedish Company Enricher Input",
+    "description": "Input for the Swedish Company Enricher actor",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "orgNumbers": {
+            "title": "Organization Numbers",
+            "type": "array",
+            "description": "List of Swedish organization numbers (10 digits, with or without dash)",
+            "editor": "stringList",
+            "example": ["5560747551", "556074-7551", "5590705058"]
+        },
+        "allabolagUrls": {
+            "title": "Allabolag URLs",
+            "type": "array",
+            "description": "Direct URLs to Allabolag company pages (alternative to org numbers)",
+            "editor": "stringList",
+            "example": ["https://www.allabolag.se/5560747551"]
+        },
+        "lookupPersonPhone": {
+            "title": "Lookup Person Phone",
+            "type": "boolean",
+            "description": "If company has no phone, search for the VD/Ordförande's phone on Merinfo/Mrkoll",
+            "default": true
+        },
+        "maxConcurrency": {
+            "title": "Max Concurrency",
+            "type": "integer",
+            "description": "Maximum parallel requests (keep low to avoid blocks)",
+            "default": 2,
+            "minimum": 1,
+            "maximum": 5
+        },
+        "delayMs": {
+            "title": "Delay (ms)",
+            "type": "integer",
+            "description": "Delay between requests in milliseconds",
+            "default": 2000,
+            "minimum": 1000,
+            "maximum": 10000
+        }
+    }
+}

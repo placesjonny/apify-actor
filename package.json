@@ -1,0 +1,21 @@
+{
+    "name": "swedish-company-enricher",
+    "version": "1.0.0",
+    "description": "Enriches Swedish companies with board members, business description, and phone numbers from Allabolag, Merinfo, and Mrkoll",
+    "type": "module",
+    "main": "src/main.js",
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "echo \"No tests yet\""
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "apify": "^3.1.0",
+        "crawlee": "^3.5.0",
+        "puppeteer": "^21.0.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}

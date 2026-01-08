@@ -1,0 +1,10 @@
+{
+    "actorSpecification": 1,
+    "name": "swedish-company-enricher",
+    "title": "Swedish Company Enricher",
+    "description": "Enriches Swedish companies with VD, Styrelseordförande, Verksamhetsbeskrivning, and phone numbers. Sources: Allabolag, Merinfo, Mrkoll.",
+    "version": "1.0.0",
+    "buildTag": "latest",
+    "input": "./input_schema.json",
+    "dockerfile": "./Dockerfile"
+}
